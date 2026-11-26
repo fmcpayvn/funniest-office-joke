@@ -10,6 +10,9 @@ import os
 
 JOKE = "The reply-all thread about not replying all is now 47 messages deep, and Legal just replied all to tell everyone to stop replying all."
 
+# The gate allows 1–200 characters; keep the joke inside it by construction.
+assert len(JOKE) <= 200, "entry must fit the 200-character gate"
+
 OUTPUT_NAME = "entry.txt"
 
 
